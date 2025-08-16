@@ -1,0 +1,10 @@
+/* Write your CSS here */
+.contianer {
+  height: 90vh;
+  background-size: cover;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
